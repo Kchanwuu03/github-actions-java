@@ -1,3 +1,5 @@
+![Java CI](https://github.com/Kchanwuu03/github-actions-java/actions/workflows/main.yml/badge.svg)<img width="648" height="23" alt="image" src="https://github.com/user-attachments/assets/2c9687e1-05eb-4e6a-afba-08c69f7f96fe" />
+
 # github-actions-java
 
 Fibonacci 계산하는 자바 프로그램으로서 github actions을 사용하여 자동으로 CI를 구현하였다.
